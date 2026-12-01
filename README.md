@@ -32,30 +32,71 @@ manually, or automate recurring extraction---all from a clean dashboard.
 
 ## 🚀 Getting Started
 
-``` bash
+### 1. Clone the repository
+
+```bash
 git clone https://github.com/hemantkarne70-tech/SmartScrape-AI.git
 cd SmartScrape-AI
 ```
 
-Follow the setup instructions for the frontend and backend in the
-repository. Configure the required environment variables, start the API
-and frontend, and start the scheduler service to enable automatic jobs.
+### 2. Configure the environment
 
-> **Scheduling note:** Scheduled jobs run only while the backend
-> scheduler is running and configured correctly. Scraping results depend
-> on each website and the scraper configuration. Respect website terms,
-> robots.txt, privacy, and applicable laws; do not bypass access
-> controls or collect data you are not authorized to access.
+Configure the required environment variables in the backend and frontend `.env` files.
+
+Install the required backend and frontend dependencies before starting the application.
+
+### 3. Run the application
+
+Open **three separate terminals** in VS Code.
+
+**Terminal 1 — Start Django Backend**
+
+```bash
+cd SmartScrape-AI/backend
+python manage.py runserver
+```
+
+Backend API will run at:
+
+`http://127.0.0.1:8000/`
+
+**Terminal 2 — Start React Frontend**
+
+```bash
+cd SmartScrape-AI/frontend
+npm run dev
+```
+
+Open the frontend URL displayed in your terminal (usually `http://localhost:5173/`).
+
+**Terminal 3 — Start the Scheduler**
+
+Open a terminal in the project's root directory:
+
+```bash
+cd SmartScrape-AI
+start_scheduler.bat
+```
+
+The scheduler enables automatic execution of your scheduled scraping jobs.
+
+### 4. Start scraping!
+
+Once all three services are running:
+
+1. Open SmartScrape AI in your browser.
+2. Enter a public website URL.
+3. Configure your extraction options.
+4. Run the scrape and preview the results.
+5. Export your extracted data in CSV or JSON format.
+6. Save jobs and configure recurring schedules.
+
+> **Scheduling note:** Scheduled jobs run only while the backend and scheduler are running and configured correctly. Scraping results depend on each website and the scraper configuration. Respect website terms, robots.txt, privacy, and applicable laws. Do not bypass access controls or collect data you are not authorized to access.
 
 ## 🤝 Contributing
 
 Suggestions, issues, and pull requests are welcome. Please open an issue
 to discuss significant changes.
-
-## 📄 License
-
-Add a `LICENSE` file to specify the permissions for using, modifying,
-and distributing this project.
 
 ------------------------------------------------------------------------
 
